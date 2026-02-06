@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: FoodDeliveryApp_Api_Gateway
+  profiles:
+    active: dev
